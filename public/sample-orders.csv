@@ -1,0 +1,6 @@
+date,customer,product,amount,status,due_date
+2026-10-02,Harbor Books,Website redesign,2600,completed,2026-10-20
+2026-10-15,Harbor Books,Monthly SEO,600,completed,2026-11-01
+2026-11-03,Mila Yoga Studio,Booking system,1900,shipped,2026-11-25
+2026-11-20,Rhein Auto Service,AI chatbot,1500,in_progress,2026-12-05
+2026-12-01,Mila Yoga Studio,Email automation,850,new,2026-12-20

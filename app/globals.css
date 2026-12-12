@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+body { @apply bg-zinc-50 text-zinc-900 antialiased; }
+
+@utility card { @apply rounded-2xl border border-zinc-200 bg-white shadow-sm; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-50; }
+@utility btn-primary { @apply btn bg-zinc-900 text-white hover:bg-zinc-700; }
+@utility btn-ghost { @apply btn border border-zinc-300 bg-white hover:bg-zinc-100; }
+@utility input { @apply w-full rounded-lg border border-zinc-300 bg-white px-3 py-2 text-sm outline-none focus:border-zinc-900 focus:ring-2 focus:ring-zinc-900/10; }
