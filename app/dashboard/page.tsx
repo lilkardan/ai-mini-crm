@@ -80,9 +80,11 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
             <h2 className="font-semibold">Revenue by month</h2>
             <div className="mt-4 flex h-40 items-end gap-3">
               {months.map((m) => (
-                <div key={m.key} className="flex flex-1 flex-col items-center gap-1">
+                <div key={m.key} className="flex h-full flex-1 flex-col items-center gap-1">
                   <span className="text-[11px] tabular-nums text-zinc-500">{m.total ? money(m.total) : ""}</span>
-                  <div className="w-full rounded-t-md bg-emerald-500/80" style={{ height: `${(m.total / maxMonth) * 100}%`, minHeight: m.total ? 4 : 1 }} />
+                  <div className="flex w-full flex-1 items-end">
+                    <div className="w-full rounded-t-md bg-emerald-500/80" style={{ height: `${(m.total / maxMonth) * 100}%`, minHeight: m.total ? 4 : 1 }} />
+                  </div>
                   <span className="text-xs text-zinc-500">{m.label}</span>
                 </div>
               ))}
